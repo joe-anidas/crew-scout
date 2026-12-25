@@ -21,7 +21,7 @@ import BotMimicDashboard from './pages/BotMimicDashboard.jsx'
 import ManageUsers from './pages/ManageUsers.jsx'
 import AuditLogs from './pages/AuditLogs.jsx'
 import ApplicationDetailAdmin from './pages/ApplicationDetailAdmin.jsx'
-import reactLogo from './assets/logo.png'
+import logo from './assets/logo.png'
 
 const ProtectedRoute = ({ children, allowedRoles = [] }) => {
   const { user, loading } = useAuth()
@@ -135,7 +135,7 @@ function AppContent() {
       <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60">
         <nav className="mx-auto max-w-7xl px-8 py-3 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
-            <img src={reactLogo} alt="Logo" className="size-7" />
+            <img src={logo} alt="" className="size-7" />
             <span className="font-semibold tracking-tight">CrewScout</span>
           </Link>
           <div className="flex items-center gap-6 text-sm text-slate-600">
