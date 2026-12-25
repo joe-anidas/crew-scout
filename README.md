@@ -523,7 +523,6 @@ crew-scout/
 ├── backend/
 │   ├── config/              # Database seeding scripts
 │   │   ├── seedDemoData.js
-│   │   ├── seedDemoJobs.js
 │   │   └── seedDemoUsers.js
 │   ├── controllers/         # Route controllers
 │   │   └── authController.js
