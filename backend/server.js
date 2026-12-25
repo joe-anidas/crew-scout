@@ -52,7 +52,7 @@ app.use(auditMiddleware)
 // ✅ Swagger API Documentation
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec, {
   explorer: true,
-  customSiteTitle: 'ATS API Documentation',
+  customSiteTitle: 'CrewScout API Documentation',
   customCss: '.swagger-ui .topbar { display: none }',
   swaggerOptions: {
     persistAuthorization: true,
@@ -125,7 +125,7 @@ const PORT = process.env.PORT || 3000;
 
 // Health check / root route
 app.get("/", (_req, res) => {
-  res.json({ status: "ok", service: "ats-backend" });
+  res.json({ status: "ok", service: "crewscout-backend" });
 });
 
 app.listen(PORT, () => {

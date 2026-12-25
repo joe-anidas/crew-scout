@@ -1,4 +1,4 @@
-# Hybrid Application Tracking System
+# CrewScout
 
 **MERN Engineer – Round 2 Assignment**
 
@@ -427,13 +427,13 @@ https://hybrid-application-tracking-system-lydq.onrender.com/api-docs
 
 ### **Postman Collection**
 Import the Postman collection for testing:
-- **File**: `Hybrid-ATS-API.postman_collection.json`
+- **File**: `CrewScout-API.postman_collection.json`
 - **Location**: Root directory of the project
 
 #### How to Import:
 1. Open Postman
 2. Click "Import" button
-3. Select `Hybrid-ATS-API.postman_collection.json`
+3. Select `CrewScout-API.postman_collection.json`
 4. Set the `baseUrl` variable to `https://hybrid-application-tracking-system-lydq.onrender.com`
 5. Login using demo credentials to get the auth token
 6. Token is automatically saved for subsequent requests
@@ -519,7 +519,7 @@ Use these credentials to test different user roles:
 
 
 ```
-hybrid-application-tracking-system/
+crew-scout/
 ├── backend/
 │   ├── config/              # Database seeding scripts
 │   │   ├── seedDemoData.js
@@ -606,8 +606,8 @@ hybrid-application-tracking-system/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/joe-anidas/hybrid-application-tracking-system.git
-cd hybrid-application-tracking-system
+git clone https://github.com/joe-anidas/crew-scout.git
+cd crew-scout
 ```
 
 2. **Backend Setup**

@@ -30,7 +30,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-white font-semibold text-lg mb-3">Hybrid ATS</h3>
+            <h3 className="text-white font-semibold text-lg mb-3">CrewScout</h3>
             <p className="text-sm text-slate-400 mb-4">
               Modern application tracking system designed to streamline your hiring <br/>process and manage applications efficiently.
             </p>
@@ -44,7 +44,7 @@ const Footer = () => {
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="mailto:contact@hybridats.com" className="hover:text-white transition-colors">
+              <a href="mailto:contact@example.com" className="hover:text-white transition-colors">
                 <Mail className="h-5 w-5" />
               </a>
             </div>
@@ -99,7 +99,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="mt-8 pt-6 border-t border-slate-800 text-sm text-slate-400 text-center">
-          <p>&copy; {new Date().getFullYear()} Hybrid ATS. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} CrewScout. All rights reserved.</p>
         </div>
       </div>
     </footer>

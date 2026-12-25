@@ -136,7 +136,7 @@ function AppContent() {
         <nav className="mx-auto max-w-7xl px-8 py-3 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
             <img src={reactLogo} alt="Logo" className="size-7" />
-            <span className="font-semibold tracking-tight">Hybrid ATS</span>
+            <span className="font-semibold tracking-tight">CrewScout</span>
           </Link>
           <div className="flex items-center gap-6 text-sm text-slate-600">
             {user && (

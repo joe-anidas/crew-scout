@@ -8,7 +8,7 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
           <div>
             <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight text-slate-900">
-              Hybrid Application Tracking System
+              CrewScout
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-600">
               A comprehensive full-stack solution that handles both automated (technical roles) and manual (non-technical roles) application workflows with complete audit trails and role-based access control.

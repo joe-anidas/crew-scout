@@ -1,4 +1,4 @@
-# Hybrid ATS — Frontend
+# CrewScout — Frontend
 
 This is a simple landing page built with React + Vite and Tailwind CSS v4.
 

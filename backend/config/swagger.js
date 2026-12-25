@@ -4,7 +4,7 @@ const options = {
   definition: {
     openapi: '3.0.0',
     info: {
-      title: 'Hybrid Application Tracking System API',
+      title: 'CrewScout API',
       version: '1.0.0',
       description: `
 A comprehensive full-stack application tracking system that handles both automated (technical roles) 
